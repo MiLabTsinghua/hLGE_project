@@ -1,0 +1,12 @@
+name: meld_age
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - pandas=2.0.3
+  - matplotlib=3.8.4
+  - scipy
+  - pip
+  - pip:
+      - meld==1.0.2

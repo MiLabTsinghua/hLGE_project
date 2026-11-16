@@ -1,0 +1,49 @@
+{
+  "sample": "GW17",
+  "reference_age": "GW18",
+  "labels": "Top1 inherited branch gates",
+  "posthoc_correction": false,
+  "stage1_parent": {
+    "lambda_g1": 0.25,
+    "lambda_g2": 0,
+    "lambda_r": 0.01,
+    "density_prior": "uniform",
+    "genes": 447
+  },
+  "stage2_progenitor_RGC_IPC": {
+    "lambda_g1": 0.25,
+    "lambda_g2": 0,
+    "lambda_r": 0.034,
+    "density_prior": "rna_count_based",
+    "lambda_d_effective": 1,
+    "genes": 300
+  },
+  "stage2_neuron_LGE_MGE_CGE": {
+    "lambda_g1": 1,
+    "lambda_g2": 0,
+    "lambda_r": 0.025,
+    "density_prior": "rna_count_based",
+    "lambda_d_effective": 1,
+    "genes": 440
+  },
+  "stage3_LGE_MSN_IN": {
+    "lambda_g1": 1,
+    "lambda_g2": 0,
+    "lambda_r": 0.04,
+    "density_prior": "rna_count_based",
+    "lambda_d_effective": 1,
+    "genes": 300
+  },
+  "seed": 20260922,
+  "epochs": 1000,
+  "final_spots": 57387,
+  "final_counts": {
+    "MGE": 22658,
+    "MSN": 12378,
+    "CGE": 7543,
+    "IPC": 5864,
+    "IN": 5310,
+    "Others": 1840,
+    "RGC": 1794
+  }
+}

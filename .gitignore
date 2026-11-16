@@ -1,0 +1,60 @@
+# Local and derived data
+**/data/
+**/Data/
+**/results/
+**/result/
+**/outputs/
+**/output/
+**/figures/
+**/figure/
+**/plots/
+**/logs/
+**/log/
+*.rds
+*.RDS
+*.RData
+*.rdata
+*.h5
+*.h5ad
+*.loom
+*.mtx
+*.mtx.gz
+*.parquet
+*.pkl
+*.pickle
+*.celloracle
+*.celloracle.*
+
+# Generated figures and reports
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+Rplots.pdf
+
+# Credentials and local configuration
+**/*.env
+!**/*.env.example
+
+# Runtime/editor files
+**/__pycache__/
+*.py[cod]
+**/.ipynb_checkpoints/
+.Rhistory
+.Rproj.user/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.out
+*.err
+
+# Unfinalized exploratory scripts and templates
+/cross_species/03_RGC_716_LogNormalize_k5_k5/scripts/sweep_rgc_lognormalize_lowanchor.R
+/CellOracle/scripts/celloracle/02_perturbation_template.ipynb
+/Tangram/RGC_fate/
+/Tangram/GW13/selected_candidate_parameters.json
+/Tangram/GW25/genes/**/positive_degs.csv

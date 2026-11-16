@@ -1,0 +1,5 @@
+base<-"/home/cyf/LGE_review/fate_experiments_20260923/RGCMSN3203_IPCMSN9935_MSNref_harmonyTheta1_adaptFALSE/prepared_allcells";out<-"/home/cyf/LGE_review/fate_experiments_20260923/RGCMSN3203_IPCMSN9935_MSNref_harmonyTheta1_adaptFALSE/harmony_theta1_PCA30";dir.create(out,recursive=TRUE,showWarnings=FALSE);dir.create(file.path(out,"results"),showWarnings=FALSE)
+suppressPackageStartupMessages({library(irlba);library(harmony);library(FateID)})
+x<-readRDS(file.path(base,"prepared/uniform_logNorm_HVG5000.rds"));inp<-readRDS(file.path(base,"prepared/fateid_inputs.rds"));md<-inp$metadata;stopifnot("batch"%in%names(md),identical(rownames(md),colnames(x)),length(inp$tar)==4)
+set.seed(12345);p<-prcomp_irlba(t(x),n=30,center=TRUE,scale.=TRUE);saveRDS(p,file.path(out,"pca_rawRNA_HVG5000.rds"))
+h<-RunHarmony(data_mat=p$x,meta_data=md,vars_use="batch",theta=1,nclust=100,max_iter=10,ncores=2,verbose=TRUE);if(nrow(h)!=ncol(x))h<-t(h);rownames(h)<-colnames(x);colnames(h)<-paste0("HPC",seq_len(ncol(h)));saveRDS(h,file.path(out,"harmony_theta1_PCA30.rds"))

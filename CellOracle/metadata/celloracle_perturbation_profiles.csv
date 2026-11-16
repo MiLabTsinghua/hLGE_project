@@ -1,0 +1,6 @@
+gene,analysis_status,atac_source,atac_cells,rna_cells,celloracle_version,motif_database,custom_dach1_motif,coaccess_threshold,motif_fpr,motif_score_threshold,knn_k,knn_pcs,knn_balanced,grn_alpha,bagging_models,link_p_threshold,link_top_n,propagation_values,primary_propagation
+DACH1,completed,GW12 high-confidence MSN ATAC,2249,27612,0.20.0,JASPAR with custom motif,UN0306.1,0.8,0.02,10.5,100,30,true,10,200,0.001,10000,"1;2;3",3
+FOXP1,completed,GW12 high-confidence MSN ATAC,2249,27612,0.20.0,JASPAR with custom motif,UN0306.1,0.8,0.02,10.5,100,30,true,10,200,0.001,10000,"1;2;3",3
+NPAS3,completed,GW12 high-confidence MSN ATAC,2249,27612,0.20.0,JASPAR with custom motif,UN0306.1,0.8,0.02,10.5,100,30,true,10,200,0.01,30000,"1;2;3",3
+PBX3,completed,GW12 high-confidence MSN ATAC,2249,27612,0.20.0,JASPAR with custom motif,UN0306.1,0.8,0.02,10.5,100,30,true,10,200,0.01,30000,"1;2;3",3
+NFIB,completed,GW12 high-confidence MSN ATAC,2249,27612,0.20.0,JASPAR with custom motif,UN0306.1,0.8,0.02,10.5,100,30,true,10,200,0.01,30000,"1;2;3",3

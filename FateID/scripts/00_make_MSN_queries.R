@@ -1,0 +1,12 @@
+suppressPackageStartupMessages(library(Seurat))
+out<-"/home/cyf/LGE_review/fate_experiments_20260923/RGCMSN3203_IPCMSN9935_MSNref_harmonyTheta1_adaptFALSE"
+dir.create(file.path(out,"inputs"),recursive=TRUE,showWarnings=FALSE)
+src<-"/home/cyf/LGE_review/hirechical_anno/final_versions_0901_real"
+r<-readRDS(file.path(src,"RGC_neuronal_IN_MSN_0923.rds"))
+i<-readRDS(file.path(src,"IPC_IN_MSN_0923.rds"))
+r<-subset(r,cells=Cells(r)[as.character(r[["RGC_MSN_annotation_0911"]][,1])=="MSN"])
+i<-subset(i,cells=Cells(i)[as.character(i[["IPC_IN_MSN_KNN"]][,1])=="MSN"])
+stopifnot(ncol(r)==3203,ncol(i)==9935)
+saveRDS(r,file.path(out,"inputs","RGC_MSN_only_3203.rds"))
+saveRDS(i,file.path(out,"inputs","IPC_MSN_only_9935.rds"))
+write.csv(data.frame(group=c("RGC_MSN_query","IPC_MSN_query"),cells=c(ncol(r),ncol(i))),file.path(out,"inputs","query_cell_counts.csv"),row.names=FALSE)

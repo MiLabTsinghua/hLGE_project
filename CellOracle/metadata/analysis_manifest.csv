@@ -1,0 +1,12 @@
+analysis,source_data,final_method,primary_outputs,status
+GW12 MSN ATAC selection,GW12 Cell Ranger ATAC plus RNA label references,Per-sample label transfer and high-confidence MSN barcode selection,MSN barcode table and selected ATAC object,Final source for completed MSN perturbations
+GW12 MSN Cicero evidence,Selected GW12 MSN ATAC,Cicero co-accessibility with the recorded Monocle/Cicero workflow,all_peaks.csv and cicero_connections.csv,Final source for completed MSN perturbations
+GW12 MSN motif evidence,Selected GW12 MSN ATAC and hg38 reference,JASPAR motif scan including DACH1 UN0306.1; FPR 0.02 and score threshold 10.5,TFinfo matrix and target-gene dictionary,Final source for completed MSN perturbations
+CellOracle virtual knockout,27,612 MSN RNA cells plus GW12 MSN ATAC evidence,CellOracle 0.20.0; gene-specific link filters; propagation 1/2/3,DACH1 FOXP1 NPAS3 PBX3 NFIB gene-effect tables and Oracle objects,Completed
+Perturbation UMAP fields,Five saved CellOracle Oracle objects,Common display settings and reference vector,PDF and PNG embedding-shift figures,Final figure code
+Five-step fate transition matrices,Saved CellOracle Oracle objects,Five-step Markov simulation with randomized-control comparison,Row-normalized transition matrices and heatmaps,Final figure code
+DACH1 KO/DEG overlap and GO,DACH1 nprop=3 effects plus full pooled MSN DEG table,One-sided direction sign tests; intersect significant effects with p_adj < 0.05 striosome-up or matrix-up DEGs; GO:BP uses all tested pooled DEG genes as the universe,Venn PDF/PNG and four directional GO:BP tables,Final downstream analysis
+DACH1 overlap network,DACH1 CellOracle links plus the final directional DEG intersection table,Three-hop directed network with a limited set of overlap genes,PDF/PNG network and selection audit,Final figure code
+Pooled MSN compartment DEG,MSN_annotated_0923 Seurat object,Combined striosome versus matrix Wilcoxon test,Full DEG table and filtered primary table,Final downstream analysis
+Pooled MSN compartment GO,Full pooled DEG table,Separate directional GO Biological Process over-representation using all tested genes as universe,GO tables and dotplots,Final downstream analysis
+GW12 IPC+MSN ATAC evidence,2,249 MSN plus 680 IPC GW12 ATAC nuclei,Prepare combined ATAC; run Cicero and motif evidence,Evidence tables and TF target dictionary,Prepared; CellOracle perturbations not run

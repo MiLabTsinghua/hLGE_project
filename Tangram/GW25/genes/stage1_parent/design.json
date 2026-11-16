@@ -1,0 +1,22 @@
+{
+  "sample": "GW25",
+  "reference_age": "GW26",
+  "design": "stage1_parent",
+  "source_h5ad": "L1/L2 H5AD loaded from h5ad directory",
+  "label_key": "L1_annotation_0901",
+  "classes": [
+    "Progenitor",
+    "Neuron",
+    "Others"
+  ],
+  "cells_by_class": {
+    "Progenitor": 2475,
+    "Neuron": 22792,
+    "Others": 2282
+  },
+  "shared_genes_before_DE": 18132,
+  "genes_per_class_cap": 150,
+  "selected_gene_count": 437,
+  "method": "Scanpy Wilcoxon one-vs-rest on all age-matched cells; logFC>=0.5, adjusted p<=0.01; exclude MT/RPL/RPS/MALAT1",
+  "seed": 20261031
+}

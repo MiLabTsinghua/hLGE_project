@@ -1,0 +1,35 @@
+{
+  "state": "complete",
+  "sample": "GW25",
+  "reference_age": "GW26",
+  "stage1_source": "/home/cyf/LGE_review/ST/tangram_gw25_stage1_bold_sweep_20261104/results/lambda_r_0.02/GW25/top1_labels.csv",
+  "top1_cascade": true,
+  "downstream_lambda_r": {
+    "stage2_progenitor_RGC_IPC": 0.0,
+    "stage2_neuron_LGE_MGE_CGE": 0.01,
+    "stage3_LGE_MSN_IN": 0.05
+  },
+  "parent_counts": {
+    "Neuron": 66155,
+    "Progenitor": 6863,
+    "Others": 5530
+  },
+  "stage2_counts": {
+    "MGE": 36049,
+    "LGE": 24708,
+    "Others": 5530,
+    "CGE": 5398,
+    "IPC": 4412,
+    "RGC": 2451
+  },
+  "final_counts": {
+    "MGE": 36049,
+    "MSN": 20576,
+    "Others": 5530,
+    "CGE": 5398,
+    "IPC": 4412,
+    "IN": 4132,
+    "RGC": 2451
+  },
+  "spots": 78548
+}

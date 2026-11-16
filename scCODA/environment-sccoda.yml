@@ -1,0 +1,15 @@
+name: sccoda_age
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.23.5
+  - pandas=2.0.3
+  - scipy
+  - statsmodels
+  - anndata
+  - pip
+  - pip:
+      - sccoda==0.1.9
+      - tensorflow==2.10.1
+      - tensorflow-probability==0.18.0

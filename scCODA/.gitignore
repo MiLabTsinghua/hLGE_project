@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+reproduction_output/
+results/
+*.log
+Rplots.pdf
