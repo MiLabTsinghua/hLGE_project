@@ -4,6 +4,8 @@
 
 The striatum is a structurally and functionally complex brain region that acts as the gate of telencephalic information output. Yet how human striatal cellular diversity emerges, and how its striosome-matrix compartmental architecture is developmentally assembled, remain largely unknown. We constructed a spatiotemporal atlas of the developing human lateral ganglionic eminence (hLGE)—the embryonic origin of striatal medium spiny neurons (MSNs)—by integrating single-cell/single-nucleus and spatial transcriptomics data from gestational weeks 10 to 26. We uncovered a multilayered gene network that orchestrates the hierarchical diversification of MSNs. We also revealed lineage specification molecular programs that commit neural progenitors to striosome/matrix identities, which ultimately guide the spatiotemporal assembly of striosome/matrix compartments. These lineage specification programs were also validated using a single-cell clonal assay as well as a conditional knockout mouse model. Our findings reveal the developmental mechanism driving the emergence of striosome-matrix compartments in the developing human striatum.
 
+![hLGE study logo](images/logo.png)
+
 This repository contains the analysis scripts used for the human developing lateral ganglionic eminence (LGE) study. The folders are independent analysis workflows; this repository is not a single end-to-end pipeline.
 
 ## Workflows
@@ -11,7 +13,7 @@ This repository contains the analysis scripts used for the human developing late
 | Folder | Contents |
 |---|---|
 | `ATAC/` | ATAC-seq label transfer and Cicero co-accessibility workflows |
-| `cellbender/` | Scrublet helper used alongside ambient-RNA and doublet processing |
+| `cellbender/` | CellBender ambient-RNA correction and Scrublet doublet-filtering scripts |
 | `CellOracle/` | DACH1 perturbation, regulatory-network, and related DEG/GO analyses |
 | `cross_species/` | Human–mouse label-transfer and expression-profile comparisons |
 | `DEG&GO/` | D1/D2 and pooled striosome–matrix differential-expression and enrichment analyses |
@@ -38,6 +40,6 @@ The exploratory Tangram RGC-fate candidate and parameter-scan folder, named swee
 - Check the source study's data-use terms before adding any data to a public repository.
 - Add an appropriate license and citations before public release. No license is selected in this repository yet.
 
-## GitHub status
+## Repository
 
-This is prepared as a local Git repository. No GitHub remote has been configured and nothing has been pushed.
+GitHub: [MiLabTsinghua/hLGE_evodevo](https://github.com/MiLabTsinghua/hLGE_evodevo)
